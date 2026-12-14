@@ -1,0 +1,4 @@
+# 图像处理依赖（本机实测组合：Python 3.14.3 + opencv-python 5.1.0 + numpy 2.5.5）
+# 用区间而不是精确锁定，方便队友在不同 Python 版本上安装。
+opencv-python>=4.10,<6
+numpy>=1.26,<3

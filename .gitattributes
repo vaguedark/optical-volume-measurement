@@ -1,0 +1,4 @@
+# 批处理文件必须保持 CRLF，否则 Windows cmd 解析会错乱。
+# 仓库里统一存 LF，检出时按平台自动转成 CRLF（Windows 下双击即可正常运行）。
+*.bat text eol=crlf
+*.cmd text eol=crlf
