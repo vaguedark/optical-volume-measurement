@@ -8,3 +8,13 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 实验产物（result.png 作为示例结果保留在仓库里）
+*.avi
+*.mp4
+*.bag

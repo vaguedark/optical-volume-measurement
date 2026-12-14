@@ -28,9 +28,14 @@
 
 ## 运行与验证
 
-- 颜色识别入门程序：`PYTHONPATH= "C:\...\Python314\python.exe" detect_red.py`
-- 或 Windows 下直接双击 `运行识别程序.bat`
-- 本仓库当前无测试套件；改动后验证用 `git status` / `git check-ignore`
+- 装依赖：`PYTHONPATH= "C:\...\Python314\python.exe" -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple`
+- 合成图（先验证环境）：`PYTHONPATH= "C:\...\Python314\python.exe" detect_red.py`
+- 真实照片：`... detect_red.py --image 照片.jpg --output out.png`，噪点多时加 `--min-area 200`
+- 或 Windows 下直接双击 `run_detect.bat`（旧名 `运行识别程序.bat` 已废弃）
+  —— bat 不再写死本机 Python 路径，会自动找 `python` / `py -3`，缺依赖自动装
+- 本仓库当前无测试套件；改动后的最低验证：跑一遍 `detect_red.py`，
+  终端应出现「找到 1 块红色区域 ... 中心 (130, 130)」，且 `result.png` 被重新生成；
+  再用 `git status` / `git check-ignore` 确认没有多余产物入库
 
 ## 学习路线（赛题二，按顺序）
 
